@@ -7,7 +7,7 @@ El objetivo de este proyecto fue **practicar el ciclo completo de QA manual**, d
 
 ## 🔍 Objetivos del proyecto
 
-* Poner en práctica conceptos básicos de **QA Manual**.
+* Poner en práctica conceptos básicos de **QA Testing Manual**.
 * Identificar y documentar casos de prueba sobre un e-commerce de ejemplo.
 * Simular un flujo de trabajo como tester manual.
 * Organizar la documentación de forma clara y ordenada.
@@ -19,8 +19,8 @@ El objetivo de este proyecto fue **practicar el ciclo completo de QA manual**, d
 Todos los documentos del proyecto están organizados en Google Drive.
 Podés acceder a ellos directamente desde acá:
 
-* 📄 [Plan de pruebas ]((https://docs.google.com/document/d/1F-fJ2jvmLfcFb0HoJUm612FIcbqzraNMBz7dZicEaw0/edit?usp=sharing))
-* ✅ [Casos de prueba ]((https://docs.google.com/spreadsheets/d/1hIgUdECJxyshBdGawYRIscsFPH6JvemDwWs1vS3DFJU/edit?usp=sharing))
+* 📄 [Plan de pruebas ](https://docs.google.com/document/d/1F-fJ2jvmLfcFb0HoJUm612FIcbqzraNMBz7dZicEaw0/edit?usp=sharing)
+* ✅ [Casos de prueba ](https://docs.google.com/spreadsheets/d/1hIgUdECJxyshBdGawYRIscsFPH6JvemDwWs1vS3DFJU/edit?usp=sharing)
 * 📊 [Informe final del proyecto ](https://docs.google.com/document/d/1SprDuaOH2UxSxTABJBCEGM2M2teqVEjVLOCqejukBAA/edit?usp=sharing)
 
 ---
@@ -42,7 +42,7 @@ Podés acceder a ellos directamente desde acá:
 
 ---
 
-## 🔗 Otros proyectos de QA
+## 🔗 Otros proyectos de QA Testing
 
-* [OrangeHRM - Testing Manual]((https://github.com/DanielGDev89/OrangeHRM---Proyecto-Testing-Manual))
+* [OrangeHRM - Testing Manual](https://github.com/DanielGDev89/OrangeHRM---Proyecto-Testing-Manual)
 * Más proyectos en proceso 🚧
